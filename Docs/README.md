@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This is the state of the project when the prototype was submitted to the P.B.
+> Academic School 2023 Hackathon and won the First Prize.
+
 # Movie Booking Simulation
 A simple movie booking app simulation made in pure JAVA, with default UI
 libraries like JSwing and JavaAWT that comes with a stock JAVA install. Stores
